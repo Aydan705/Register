@@ -1,0 +1,14 @@
+C:\Users\Asus Vivobook\Desktop\CodeAcademy\Register\Register\obj\Debug\net9.0\Register.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Asus Vivobook\Desktop\CodeAcademy\Register\Register\obj\Debug\net9.0\Register.AssemblyInfoInputs.cache
+C:\Users\Asus Vivobook\Desktop\CodeAcademy\Register\Register\obj\Debug\net9.0\Register.AssemblyInfo.cs
+C:\Users\Asus Vivobook\Desktop\CodeAcademy\Register\Register\obj\Debug\net9.0\Register.csproj.CoreCompileInputs.cache
+C:\Users\Asus Vivobook\Desktop\CodeAcademy\Register\Register\bin\Debug\net9.0\Register.exe
+C:\Users\Asus Vivobook\Desktop\CodeAcademy\Register\Register\bin\Debug\net9.0\Register.deps.json
+C:\Users\Asus Vivobook\Desktop\CodeAcademy\Register\Register\bin\Debug\net9.0\Register.runtimeconfig.json
+C:\Users\Asus Vivobook\Desktop\CodeAcademy\Register\Register\bin\Debug\net9.0\Register.dll
+C:\Users\Asus Vivobook\Desktop\CodeAcademy\Register\Register\bin\Debug\net9.0\Register.pdb
+C:\Users\Asus Vivobook\Desktop\CodeAcademy\Register\Register\obj\Debug\net9.0\Register.dll
+C:\Users\Asus Vivobook\Desktop\CodeAcademy\Register\Register\obj\Debug\net9.0\refint\Register.dll
+C:\Users\Asus Vivobook\Desktop\CodeAcademy\Register\Register\obj\Debug\net9.0\Register.pdb
+C:\Users\Asus Vivobook\Desktop\CodeAcademy\Register\Register\obj\Debug\net9.0\Register.genruntimeconfig.cache
+C:\Users\Asus Vivobook\Desktop\CodeAcademy\Register\Register\obj\Debug\net9.0\ref\Register.dll
