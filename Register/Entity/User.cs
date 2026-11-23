@@ -53,10 +53,12 @@ namespace Register.Entity
                         }
                     });
                     Console.WriteLine("Telefon nomresi düzgün daxil edildi.");
+                    _MobileOrEmail= input;
                 }
                 else if (input.Length >= 5 && input.Contains("@") && input.Contains("."))
                 {
                     Console.WriteLine("Email düzgün daxil edildi.");
+                    _MobileOrEmail = input;
                 }
                 else
                 {
@@ -65,6 +67,7 @@ namespace Register.Entity
                 }
             }
         }
+        
         public string Password 
         { 
             get { return _Password; }
@@ -89,6 +92,7 @@ namespace Register.Entity
                         && input.Any(c => !char.IsLetterOrDigit(c) && !char.IsWhiteSpace(c)))
                     {
                         Console.WriteLine("Şifrə düzgün daxil edildi.");
+                        _Password = input;
                     }
                     else
                     {
@@ -112,6 +116,7 @@ namespace Register.Entity
                 else if (value.Date.AddYears(13) <= DateTime.Today)
                 {
                     Console.WriteLine("Doğum tarixi düzgün daxil edildi.");
+                    _DateOfBirth = value;
                 }
                 else
                 {
@@ -144,6 +149,7 @@ namespace Register.Entity
                 else
                 {
                     Console.WriteLine("Ad düzgün daxil edildi.");
+                    _Name = input;
                 }
             }
         }
@@ -168,14 +174,15 @@ namespace Register.Entity
                     Console.WriteLine("İstifadəçi adında ən azı bir hərf və ya rəqəm olmalıdır.");
                     return;
                 }
-                else if (input.All(c => char.IsLetterOrDigit(c) || c == '_' || c == '.'))
+                else if (!input.All(c => char.IsLetterOrDigit(c) || c == '_' || c == '.'))
                 {
-                    Console.WriteLine("İstifadəçi adı yalnız hərflər, rəqəmlər və alt xətt (_) içerməlidir.");
+                    Console.WriteLine("İstifadəçi adı yalnız hərflər, rəqəmlər, alt xətt (_) və nöqtə (.) içərə bilər.");
                     return;
                 }
                 else
                 {
                     Console.WriteLine("İstifadəçi adı düzgün daxil edildi.");
+                    _UserName = input;
                 }
             }
         }
